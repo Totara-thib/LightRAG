@@ -6,7 +6,7 @@ name: CLI Package
 # checks that split: it runs only when the packaging or the CLI changes.
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     paths: &cli_package_paths
       - 'lightrag-cli/**'
       # The pin check reads the core version from here.

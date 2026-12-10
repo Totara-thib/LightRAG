@@ -7,7 +7,7 @@ on:
   # suite (AGENTS.md, Testing), and so does every push, which is what catches
   # two PRs that pass separately but break together.
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
   pull_request:
     branches: [ main, dev, 'dev-*' ]
     types: [opened, synchronize, reopened, ready_for_review]

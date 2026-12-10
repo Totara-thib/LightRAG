@@ -16,7 +16,7 @@ name: Evaluation Tests
 # list in sync with what the evaluation module and its tests read.
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     paths:
       - 'lightrag/evaluation/**'
       - 'tests/evaluation/**'

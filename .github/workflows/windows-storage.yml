@@ -2,7 +2,7 @@ name: Windows Storage Tests
 
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     paths:
       - 'lightrag/private_file.py'
       - 'tests/test_private_file.py'

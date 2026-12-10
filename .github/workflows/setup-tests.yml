@@ -7,7 +7,7 @@ name: Setup Wizard Tests
 # with what the wizard and its tests read.
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     paths:
       - 'scripts/setup/**'
       - 'tests/setup/**'

@@ -2,7 +2,7 @@ name: Linting and Formatting
 
 on:
     push:
-        branches: [ main, dev, 'dev-*' ]
+        branches: [main, dev, 'dev-*', tmp-ci-run]
     pull_request:
         branches: [ main, dev, 'dev-*' ]
         types: [opened, synchronize, reopened, ready_for_review]

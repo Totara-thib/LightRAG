@@ -2,7 +2,7 @@ name: PostgreSQL Smoke Tests
 
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     # One list for both events (the pull_request filter aliases it). It names
     # every lightrag module the smoke tests run against a real PostgreSQL:
     # the PG backends, the shared storage layer, the configuration storage

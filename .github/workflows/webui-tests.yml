@@ -2,7 +2,7 @@ name: WebUI Unit Tests
 
 on:
   push:
-    branches: [ main, dev, 'dev-*' ]
+    branches: [main, dev, 'dev-*', tmp-ci-run]
     paths:
       - 'lightrag_webui/**'
       - '.github/workflows/webui-tests.yml'
